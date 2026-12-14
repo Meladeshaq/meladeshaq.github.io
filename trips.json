@@ -1,0 +1,616 @@
+[
+ {
+  "id": 1,
+  "ci": 1,
+  "d": 1,
+  "pr": 80,
+  "r": 4.8,
+  "g": "#b8741a,#7a3d0c",
+  "tr": {
+   "ar": {
+    "n": "رحلة الأقصر بالأتوبيس (سوبر الأقصر)",
+    "p": "الأقصر · أتوبيس",
+    "pl": [
+     "معبد الكرنك",
+     "وادي الملوك",
+     "معبد حتشبسوت",
+     "تمثالا ممنون",
+     "غداء",
+     "مرشد بلغة بولندية أو تشيكية"
+    ]
+   },
+   "en": {
+    "n": "Luxor by Coach (Super Luxor)",
+    "p": "Luxor · Coach",
+    "pl": [
+     "Karnak Temple",
+     "Valley of the Kings",
+     "Hatshepsut Temple",
+     "Colossi of Memnon",
+     "Lunch",
+     "Polish- or Czech-speaking guide"
+    ]
+   },
+   "pl": {
+    "n": "Luksor autokarem (Super Luksor)",
+    "p": "Luksor · Autokar",
+    "pl": [
+     "Świątynia w Karnaku",
+     "Dolina Królów",
+     "Świątynia Hatszepsut",
+     "Kolosy Memnona",
+     "Obiad",
+     "Przewodnik mówiący po polsku lub czesku"
+    ]
+   },
+   "cs": {
+    "n": "Luxor autobusem (Super Luxor)",
+    "p": "Luxor · Autobus",
+    "pl": [
+     "Chrám v Karnaku",
+     "Údolí králů",
+     "Hatšepsutin chrám",
+     "Memnonovy kolosy",
+     "Oběd",
+     "Průvodce mluvící polsky nebo česky"
+    ]
+   }
+  }
+ },
+ {
+  "id": 2,
+  "ci": 1,
+  "d": 1,
+  "pr": 90,
+  "r": 4.8,
+  "g": "#b8741a,#7a3d0c",
+  "tr": {
+   "ar": {
+    "n": "رحلة الأقصر برايفت (ميني باص)",
+    "p": "الأقصر · برايفت حتى 8 أشخاص",
+    "pl": [
+     "معبد الكرنك",
+     "غداء",
+     "معبد حتشبسوت",
+     "وادي الملوك",
+     "تمثالا ممنون",
+     "مرشد يتكلم البولندية"
+    ]
+   },
+   "en": {
+    "n": "Luxor Private Minibus",
+    "p": "Luxor · Private, max 8 guests",
+    "pl": [
+     "Karnak Temple",
+     "Lunch",
+     "Hatshepsut Temple",
+     "Valley of the Kings",
+     "Colossi of Memnon",
+     "Polish-speaking guide"
+    ]
+   },
+   "pl": {
+    "n": "Luksor prywatnie (minibus)",
+    "p": "Luksor · Prywatnie, maks. 8 osób",
+    "pl": [
+     "Świątynia w Karnaku",
+     "Obiad",
+     "Świątynia Hatszepsut",
+     "Dolina Królów",
+     "Kolosy Memnona",
+     "Przewodnik mówiący po polsku"
+    ]
+   },
+   "cs": {
+    "n": "Luxor soukromě (minibus)",
+    "p": "Luxor · Soukromě, max. 8 osob",
+    "pl": [
+     "Chrám v Karnaku",
+     "Oběd",
+     "Hatšepsutin chrám",
+     "Údolí králů",
+     "Memnonovy kolosy",
+     "Průvodce mluvící polsky"
+    ]
+   }
+  }
+ },
+ {
+  "id": 3,
+  "ci": 1,
+  "d": 1,
+  "pr": 90,
+  "r": 4.8,
+  "g": "#b8741a,#7a3d0c",
+  "tr": {
+   "ar": {
+    "n": "القاهرة بالأتوبيس",
+    "p": "القاهرة · أتوبيس",
+    "pl": [
+     "المتحف المصري الكبير",
+     "الأهرامات وأبو الهول",
+     "غداء",
+     "مرشد بلغة بولندية أو تشيكية"
+    ]
+   },
+   "en": {
+    "n": "Cairo by Coach",
+    "p": "Cairo · Coach",
+    "pl": [
+     "Grand Egyptian Museum",
+     "The Pyramids and the Sphinx",
+     "Lunch",
+     "Polish- or Czech-speaking guide"
+    ]
+   },
+   "pl": {
+    "n": "Kair autokarem",
+    "p": "Kair · Autokar",
+    "pl": [
+     "Wielkie Muzeum Egipskie",
+     "Piramidy i Sfinks",
+     "Obiad",
+     "Przewodnik mówiący po polsku lub czesku"
+    ]
+   },
+   "cs": {
+    "n": "Káhira autobusem",
+    "p": "Káhira · Autobus",
+    "pl": [
+     "Velké egyptské muzeum",
+     "Pyramidy a Sfinga",
+     "Oběd",
+     "Průvodce mluvící polsky nebo česky"
+    ]
+   }
+  }
+ },
+ {
+  "id": 4,
+  "ci": 1,
+  "d": 1,
+  "pr": 110,
+  "r": 4.8,
+  "g": "#b8741a,#7a3d0c",
+  "tr": {
+   "ar": {
+    "n": "القاهرة برايفت",
+    "p": "القاهرة · برايفت حتى 8 أفراد",
+    "pl": [
+     "المتحف المصري الكبير",
+     "الأهرامات وأبو الهول",
+     "غداء",
+     "مرشد يتكلم البولندية"
+    ]
+   },
+   "en": {
+    "n": "Cairo Private",
+    "p": "Cairo · Private, max 8 guests",
+    "pl": [
+     "Grand Egyptian Museum",
+     "The Pyramids and the Sphinx",
+     "Lunch",
+     "Polish-speaking guide"
+    ]
+   },
+   "pl": {
+    "n": "Kair prywatnie",
+    "p": "Kair · Prywatnie, maks. 8 osób",
+    "pl": [
+     "Wielkie Muzeum Egipskie",
+     "Piramidy i Sfinks",
+     "Obiad",
+     "Przewodnik mówiący po polsku"
+    ]
+   },
+   "cs": {
+    "n": "Káhira soukromě",
+    "p": "Káhira · Soukromě, max. 8 osob",
+    "pl": [
+     "Velké egyptské muzeum",
+     "Pyramidy a Sfinga",
+     "Oběd",
+     "Průvodce mluvící polsky"
+    ]
+   }
+  }
+ },
+ {
+  "id": 5,
+  "ci": 1,
+  "d": 1,
+  "pr": 90,
+  "r": 4.8,
+  "g": "#b8741a,#7a3d0c",
+  "tr": {
+   "ar": {
+    "n": "القاهرة القبطية والإسلامية",
+    "p": "القاهرة · برايفت حتى 8 أفراد",
+    "pl": [
+     "القلعة (القاهرة الإسلامية)",
+     "القاهرة القبطية، مكان اختفاء العائلة المقدسة",
+     "الأهرامات وأبو الهول",
+     "غداء",
+     "مرشد يتكلم البولندية"
+    ]
+   },
+   "en": {
+    "n": "Coptic & Islamic Cairo",
+    "p": "Cairo · Private, max 8 guests",
+    "pl": [
+     "The Citadel (Islamic Cairo)",
+     "Coptic Cairo, where the Holy Family took refuge",
+     "The Pyramids and the Sphinx",
+     "Lunch",
+     "Polish-speaking guide"
+    ]
+   },
+   "pl": {
+    "n": "Kair koptyjski i islamski",
+    "p": "Kair · Prywatnie, maks. 8 osób",
+    "pl": [
+     "Cytadela (islamski Kair)",
+     "Koptyjski Kair, miejsce schronienia Świętej Rodziny",
+     "Piramidy i Sfinks",
+     "Obiad",
+     "Przewodnik mówiący po polsku"
+    ]
+   },
+   "cs": {
+    "n": "Koptská a islámská Káhira",
+    "p": "Káhira · Soukromě, max. 8 osob",
+    "pl": [
+     "Citadela (islámská Káhira)",
+     "Koptská Káhira, místo úkrytu Svaté rodiny",
+     "Pyramidy a Sfinga",
+     "Oběd",
+     "Průvodce mluvící polsky"
+    ]
+   }
+  }
+ },
+ {
+  "id": 6,
+  "ci": 2,
+  "d": 1,
+  "pr": 30,
+  "r": 4.8,
+  "g": "#0f7f95,#0a4a63",
+  "tr": {
+   "ar": {
+    "n": "رحلة Orange Bay",
+    "p": "الغردقة · بحر",
+    "pl": [
+     "غطس سنوركلينج مرتين",
+     "غداء على المركب",
+     "وقت حر على جزيرة أورنج"
+    ]
+   },
+   "en": {
+    "n": "Orange Bay Trip",
+    "p": "Hurghada · Sea",
+    "pl": [
+     "Two snorkeling stops",
+     "Lunch on the boat",
+     "Free time on Orange Island"
+    ]
+   },
+   "pl": {
+    "n": "Wycieczka Orange Bay",
+    "p": "Hurghada · Morze",
+    "pl": [
+     "Dwa przystanki na snorkeling",
+     "Obiad na łodzi",
+     "Czas wolny na Wyspie Orange"
+    ]
+   },
+   "cs": {
+    "n": "Výlet Orange Bay",
+    "p": "Hurghada · Moře",
+    "pl": [
+     "Dvě zastávky na šnorchlování",
+     "Oběd na lodi",
+     "Volný čas na ostrově Orange"
+    ]
+   }
+  }
+ },
+ {
+  "id": 7,
+  "ci": 2,
+  "d": 1,
+  "pr": 30,
+  "r": 4.8,
+  "g": "#0f7f95,#0a4a63",
+  "tr": {
+   "ar": {
+    "n": "رحلة Hula Hula",
+    "p": "الغردقة · بحر",
+    "pl": [
+     "غطس سنوركلينج",
+     "غداء على المركب",
+     "وقت حر على الجزيرة"
+    ]
+   },
+   "en": {
+    "n": "Hula Hula Trip",
+    "p": "Hurghada · Sea",
+    "pl": [
+     "Snorkeling",
+     "Lunch on the boat",
+     "Free time on the island"
+    ]
+   },
+   "pl": {
+    "n": "Wycieczka Hula Hula",
+    "p": "Hurghada · Morze",
+    "pl": [
+     "Snorkeling",
+     "Obiad na łodzi",
+     "Czas wolny na wyspie"
+    ]
+   },
+   "cs": {
+    "n": "Výlet Hula Hula",
+    "p": "Hurghada · Moře",
+    "pl": [
+     "Šnorchlování",
+     "Oběd na lodi",
+     "Volný čas na ostrově"
+    ]
+   }
+  }
+ },
+ {
+  "id": 8,
+  "ci": 2,
+  "d": 1,
+  "pr": 50,
+  "r": 4.8,
+  "g": "#0f7f95,#0a4a63",
+  "tr": {
+   "ar": {
+    "n": "رحلة Eden Island",
+    "p": "الغردقة · بحر",
+    "pl": [
+     "غطس سنوركلينج مرتين",
+     "غداء على المركب",
+     "وقت حر على الجزيرة"
+    ]
+   },
+   "en": {
+    "n": "Eden Island Trip",
+    "p": "Hurghada · Sea",
+    "pl": [
+     "Two snorkeling stops",
+     "Lunch on the boat",
+     "Free time on the island"
+    ]
+   },
+   "pl": {
+    "n": "Wycieczka Eden Island",
+    "p": "Hurghada · Morze",
+    "pl": [
+     "Dwa przystanki na snorkeling",
+     "Obiad na łodzi",
+     "Czas wolny na wyspie"
+    ]
+   },
+   "cs": {
+    "n": "Výlet Eden Island",
+    "p": "Hurghada · Moře",
+    "pl": [
+     "Dvě zastávky na šnorchlování",
+     "Oběd na lodi",
+     "Volný čas na ostrově"
+    ]
+   }
+  }
+ },
+ {
+  "id": 9,
+  "ci": 2,
+  "d": 1,
+  "pr": 20,
+  "r": 4.8,
+  "g": "#0f7f95,#0a4a63",
+  "tr": {
+   "ar": {
+    "n": "رحلة Sea Scope",
+    "p": "الغردقة · بحر",
+    "pl": []
+   },
+   "en": {
+    "n": "Sea Scope Trip",
+    "p": "Hurghada · Sea",
+    "pl": []
+   },
+   "pl": {
+    "n": "Wycieczka Sea Scope",
+    "p": "Hurghada · Morze",
+    "pl": []
+   },
+   "cs": {
+    "n": "Výlet Sea Scope",
+    "p": "Hurghada · Moře",
+    "pl": []
+   }
+  }
+ },
+ {
+  "id": 10,
+  "ci": 2,
+  "d": 1,
+  "pr": 30,
+  "r": 4.8,
+  "g": "#0f7f95,#0a4a63",
+  "tr": {
+   "ar": {
+    "n": "عرض الدولفين (Dolphin Show)",
+    "p": "الغردقة · بحر",
+    "pl": [
+     "عرض مدته 40 دقيقة لمشاهدة الدولفين",
+     "إمكانية السباحة مع الدولفين"
+    ]
+   },
+   "en": {
+    "n": "Dolphin Show",
+    "p": "Hurghada · Sea",
+    "pl": [
+     "A 40-minute dolphin show",
+     "Option to swim with the dolphins"
+    ]
+   },
+   "pl": {
+    "n": "Pokaz delfinów (Dolphin Show)",
+    "p": "Hurghada · Morze",
+    "pl": [
+     "40-minutowy pokaz delfinów",
+     "Możliwość pływania z delfinami"
+    ]
+   },
+   "cs": {
+    "n": "Show s delfíny (Dolphin Show)",
+    "p": "Hurghada · Moře",
+    "pl": [
+     "40minutová show s delfíny",
+     "Možnost plavání s delfíny"
+    ]
+   }
+  }
+ },
+ {
+  "id": 11,
+  "ci": 3,
+  "d": 1,
+  "pr": 30,
+  "r": 4.8,
+  "g": "#c99a3a,#8a5a14",
+  "tr": {
+   "ar": {
+    "n": "رحلة السفاري",
+    "p": "الغردقة · صحراء",
+    "pl": [
+     "رحلة طول اليوم إلى الصحراء",
+     "ركوب كواد (ضمن السعر)",
+     "ركوب جمل",
+     "حفلة",
+     "عشاء"
+    ]
+   },
+   "en": {
+    "n": "Desert Safari",
+    "p": "Hurghada · Desert",
+    "pl": [
+     "Full-day trip into the desert",
+     "Quad biking (included)",
+     "Camel ride",
+     "Show",
+     "Dinner"
+    ]
+   },
+   "pl": {
+    "n": "Safari na pustyni",
+    "p": "Hurghada · Pustynia",
+    "pl": [
+     "Całodniowa wycieczka na pustynię",
+     "Quady (w cenie)",
+     "Przejażdżka na wielbłądzie",
+     "Pokaz",
+     "Kolacja"
+    ]
+   },
+   "cs": {
+    "n": "Safari v poušti",
+    "p": "Hurghada · Poušť",
+    "pl": [
+     "Celodenní výlet do pouště",
+     "Čtyřkolky (v ceně)",
+     "Projížďka na velbloudovi",
+     "Show",
+     "Večeře"
+    ]
+   }
+  }
+ },
+ {
+  "id": 12,
+  "ci": 3,
+  "d": 1,
+  "pr": 30,
+  "r": 4.8,
+  "g": "#c99a3a,#8a5a14",
+  "tr": {
+   "ar": {
+    "n": "رحلة ركوب الخيل",
+    "p": "الغردقة · صحراء",
+    "pl": []
+   },
+   "en": {
+    "n": "Horse Riding",
+    "p": "Hurghada · Desert",
+    "pl": []
+   },
+   "pl": {
+    "n": "Jazda konna",
+    "p": "Hurghada · Pustynia",
+    "pl": []
+   },
+   "cs": {
+    "n": "Jízda na koni",
+    "p": "Hurghada · Poušť",
+    "pl": []
+   }
+  }
+ },
+ {
+  "id": 13,
+  "ci": 4,
+  "d": 1,
+  "pr": 15,
+  "r": 4.8,
+  "g": "#6a5acd,#3b2f8f",
+  "tr": {
+   "ar": {
+    "n": "سيتي تور الغردقة",
+    "p": "الغردقة · مدينة",
+    "pl": [
+     "زيارة مدينة الغردقة",
+     "المدينة القديمة",
+     "جولات شوبينج",
+     "هدية: مجانًا مع كل رحلتين"
+    ]
+   },
+   "en": {
+    "n": "Hurghada City Tour",
+    "p": "Hurghada · City",
+    "pl": [
+     "A visit to Hurghada city",
+     "The old town",
+     "Shopping stops",
+     "Gift: free with every two trips"
+    ]
+   },
+   "pl": {
+    "n": "Zwiedzanie Hurghady (City Tour)",
+    "p": "Hurghada · Miasto",
+    "pl": [
+     "Zwiedzanie miasta Hurghada",
+     "Stare miasto",
+     "Przystanki na zakupy",
+     "Prezent: gratis przy każdych dwóch wycieczkach"
+    ]
+   },
+   "cs": {
+    "n": "Prohlídka Hurghady (City Tour)",
+    "p": "Hurghada · Město",
+    "pl": [
+     "Prohlídka města Hurghada",
+     "Staré město",
+     "Zastávky na nákupy",
+     "Dárek: zdarma při každých dvou výletech"
+    ]
+   }
+  }
+ }
+]
